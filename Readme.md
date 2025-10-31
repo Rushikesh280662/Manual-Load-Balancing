@@ -140,7 +140,7 @@ If you encounter errors:
 Verify each instance by opening their public IPs in a browser.  
 You should see **“Welcome to the 1st server”** for all, as they’re replicas.
 
-![alt text](image-1.png)
+![alt text](Flowchart-1.png)
                                                Flowchart 
 
 > 💡 You can delete the AMI later to avoid charges:
