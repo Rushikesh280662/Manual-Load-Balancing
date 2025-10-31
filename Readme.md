@@ -207,6 +207,10 @@ Wait until the **Status** becomes **Active**.
 http://<load-balancer-dns>
 ```
 
+
+https://github.com/user-attachments/assets/7612df62-321e-4100-bae8-ed062d71a5b1
+
+
 Each refresh should show a different server (1st, 2nd, or 3rd), proving that the load balancer is distributing traffic evenly.
 
 ---
