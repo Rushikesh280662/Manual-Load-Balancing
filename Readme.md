@@ -140,8 +140,7 @@ If you encounter errors:
 Verify each instance by opening their public IPs in a browser.  
 You should see **“Welcome to the 1st server”** for all, as they’re replicas.
 
-![alt text](Flowchart-1.png)
-                                               Flowchart 
+![Flowchart](Flowchart-1.png)
 
 > 💡 You can delete the AMI later to avoid charges:
 > Go to **AMIs → Select → Actions → Deregister.**
@@ -207,10 +206,6 @@ Wait until the **Status** becomes **Active**.
 http://<load-balancer-dns>
 ```
 
-
-https://github.com/user-attachments/assets/7612df62-321e-4100-bae8-ed062d71a5b1
-
-
 Each refresh should show a different server (1st, 2nd, or 3rd), proving that the load balancer is distributing traffic evenly.
 
 ---
@@ -221,7 +216,10 @@ Your setup now includes:
 
 - **3 EC2 instances** running NGINX  
 - **1 Application Load Balancer** distributing HTTP traffic  
-- **Automatic failover and scalability**  
+- **Automatic failover and scalability**
+
+## The final outcome probably look like this
+https://github.com/user-attachments/assets/2d2cd0e5-b46f-4435-ba25-99cbb0047b73
 
 Each refresh hits a different backend server, confirming that load balancing works as expected.
 
@@ -237,13 +235,9 @@ Each refresh hits a different backend server, confirming that load balancing wor
 
 ## 📄 Author
 
-**Engineer**  
-Cloud Computing Enthusiast | AWS Learner | Practicing High Availability Architecture  
+**Rushikesh Dase**  
+Cloud Computing Enthusiast | AWS Learner  
+📧 *daserushikesh@gmail.com*
 
----
-
-## 🏁 Summary
-
-You’ve successfully deployed a scalable, fault-tolerant, and load-balanced web environment on AWS using EC2 and NGINX.  
-Each server responds uniquely, confirming traffic is evenly distributed by the ALB.
-
+### 🔗 Connect with Me
+If you’d like to check out more of my cloud-related hands-on practices and projects, connect with me on [LinkedIn](https://www.linkedin.com/in/rushi-dase).
